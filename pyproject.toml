@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-model-dir-headers"
+description = "Shows the source directories of model / file-selection dropdowns at the top of the dropdown."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[tool.comfy]
+DisplayName = "Model Directory Headers"
+includes = []
